@@ -1,0 +1,98 @@
+# ============================================================
+# Guidewire ClaimCenter Customization Distribution - .gitignore
+# ============================================================
+
+# -----------------------------------------------
+# Gradle build outputs & caches
+# -----------------------------------------------
+.gradle/
+build/
+**/build/
+out/
+gradle/cache/
+
+# -----------------------------------------------
+# Guidewire generated code & artifacts
+# -----------------------------------------------
+**/generated/
+**/generated_classes/
+**/tmp/
+**/deploy/
+
+# -----------------------------------------------
+# Local Guidewire binary/distribution packages
+# (large binaries committed separately or obtained from Guidewire)
+# -----------------------------------------------
+*.zip
+*.war
+*.jar
+*.ear
+
+# -----------------------------------------------
+# Guidewire local Maven repository
+# (populated by the build, not source-controlled)
+# -----------------------------------------------
+repository/
+
+# -----------------------------------------------
+# Guidewire deployed web application (runtime artifact)
+# -----------------------------------------------
+webapps/
+
+# -----------------------------------------------
+# Guidewire platform plugins & compiled web resources
+# (distribution binaries, not customization source)
+# -----------------------------------------------
+modules/configuration/plugins/
+modules/configuration/webresources/
+
+# -----------------------------------------------
+# Guidewire Studio & IDE artifacts
+# -----------------------------------------------
+studio/plugins/
+studio/pluginstudio-plugins/
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# -----------------------------------------------
+# Solr index data
+# -----------------------------------------------
+solr/
+
+# -----------------------------------------------
+# Javadoc output
+# -----------------------------------------------
+javadoc/
+
+# -----------------------------------------------
+# OS-generated files
+# -----------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -----------------------------------------------
+# Logs & temporary files
+# -----------------------------------------------
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# -----------------------------------------------
+# Java compiled output (outside build/)
+# -----------------------------------------------
+*.class
+
+# -----------------------------------------------
+# Sensitive / environment-specific config
+# -----------------------------------------------
+local.properties
+*.local.properties
