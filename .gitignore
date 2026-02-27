@@ -96,3 +96,5 @@ desktop.ini
 # -----------------------------------------------
 local.properties
 *.local.properties
+
+modules/configuration/bin/*
